@@ -1,4 +1,4 @@
-<!-- Pixel art: img/pixel/game.py, scenes.py and cards.py draw it. Day in light mode, night in dark mode. -->
+<!-- Pixel art: img/pixel/game.py, scenes.py, player.py, cards.py, concert.py and snake.py draw it. Day in light mode, night in dark mode. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/game-dark.svg">
   <img width="100%" alt="Manish Patil. A pixel game that plays itself: a run through the forest, a mine cart, a night drive, and a space fight against a giant bug." src="./img/pixel/game-light.svg">
@@ -52,20 +52,31 @@ Five of them lead to things I made. The sixth one has a sign.
   <img width="100%" alt="A much bigger bug chases the dog" src="./img/pixel/run2-light.svg">
 </picture>
 
-## Level 2: Meet the player
+## Level 2: Choose your player
+
+Six players, all of them me. One is still locked.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/player-dark.svg">
+  <img width="100%" alt="Choose your player. The pixel me as a student, a bot teacher, a lap breaker, a cloud ranger and off duty. The sixth one, an astronaut, is still locked." src="./img/pixel/player-light.svg">
+</picture>
+
+### Quest log
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/desk-dark.svg">
   <img align="right" width="330" alt="The pixel me codes at a desk. Next to it, a cat slowly pushes the coffee mug off the table." src="./img/pixel/desk-light.svg">
 </picture>
 
-- 🎓 **Class:** BTech computer science student
-- 👁️ **Special move:** computer vision and reinforcement learning, running live in a browser
-- 🌱 **Training now:** AI/ML and cloud computing
-- ☁️ **Guild:** Google Arcade, Diamond League ([my skill badges](https://www.cloudskillsboost.google/public_profiles/d34b4468-ff57-480d-8675-b9a4e550d50b))
-- 🚀 **Dream quest:** aerospace. The rocket in the game is no accident.
-- 🎮 **Off duty:** drawing, GTA, Minecraft, anime and music
-- 💀 **Weakness:** watch the cat for a few seconds
+- ✅ **Teach a computer to read faces.** It went from 57% right to 86%.
+- ✅ **Teach a car to race.** It crashed thousands of times first.
+- ✅ **Reach the Diamond League** in Google Arcade. [Here are the badges](https://www.cloudskillsboost.google/public_profiles/d34b4468-ff57-480d-8675-b9a4e550d50b).
+- ⏳ **Finish the BTech** in computer science.
+- ⏳ **Level up** in AI/ML and cloud computing.
+- 🔒 **Build something that flies.** Aerospace is the dream. The astronaut is waiting.
+- ❌ **Save one mug from the cat.** Keep watching, you'll see.
+
+Between quests I draw, play GTA and Minecraft, and watch anime. The music is always on.
 
 <br clear="both">
 
@@ -100,19 +111,33 @@ Four of these are real. The tests behind the FER numbers are in [its README](htt
 
 </details>
 
-## Soundtrack
+## Level 4: The concert
 
-<a href="https://github.com/manishpatil55/spindle"><img align="right" width="370" alt="The song I played last, drawn live by Spindle" src="https://spindle-widgets.vercel.app/api/spotify"></a>
+The big screen is real. It shows the song I'm playing right now, or the last one I played. **Press it, and that song opens on Spotify.**
 
-This is what I'm listening to, or the last thing I played. The card is live, and it's one of mine: **Spindle** draws it in the colours of the cover.
+<p align="center"><a href="https://spindle-widgets.vercel.app/api/spotify?format=open"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/stage-top-dark.svg"><img width="100%" align="top" alt="A stage with moving lights. A sign says: now on stage" src="./img/pixel/stage-top-light.svg"></picture></a><a href="https://spindle-widgets.vercel.app/api/spotify?format=open"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/stage-left-dark.svg"><img width="22.857%" align="top" alt="The pixel me plays the guitar" src="./img/pixel/stage-left-light.svg"></picture></a><a href="https://spindle-widgets.vercel.app/api/spotify?format=open"><img width="54.286%" align="top" alt="My song, live" src="https://spindle-widgets.vercel.app/api/spotify"></a><a href="https://spindle-widgets.vercel.app/api/spotify?format=open"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/stage-right-dark.svg"><img width="22.857%" align="top" alt="A cat in headphones is the DJ" src="./img/pixel/stage-right-light.svg"></picture></a><a href="https://spindle-widgets.vercel.app/api/spotify?format=open"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/stage-crowd-dark.svg"><img width="100%" align="top" alt="The crowd jumps. A dog is carried over the heads. Signs say: one more, and I love the cat" src="./img/pixel/stage-crowd-light.svg"></picture></a></p>
 
-Want one in your own README? [Pick a theme](https://spindle-widgets.vercel.app).
-
-<br clear="both">
+The cat is not a trained DJ. The screen is **[Spindle](https://github.com/manishpatil55/spindle)**, and I built it: it listens along and paints itself in the colours of the cover. It's free, it has 40 looks, and it can play on your page too. [Pick yours](https://spindle-widgets.vercel.app).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/run4-dark.svg">
   <img width="100%" alt="A lot of bugs chase everyone" src="./img/pixel/run4-light.svg">
+</picture>
+
+## Final boss: the snake
+
+It eats my work. Every day I commit, something grows in the garden: a sprout for a small day, a pumpkin for a big one. These are my real numbers, and it comes back for more twice a day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishpatil55/manishpatil55/output/pixel-snake-dark.svg">
+  <img width="100%" alt="A long pixel snake eats a year of my contributions out of a garden, while the pixel me and the dog run after it" src="https://raw.githubusercontent.com/manishpatil55/manishpatil55/output/pixel-snake-light.svg">
+</picture>
+
+**Classic mode.** The original. Still hungry.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishpatil55/manishpatil55/output/snake-dark.svg">
+  <img width="100%" alt="A snake eats the squares of my contribution graph" src="https://raw.githubusercontent.com/manishpatil55/manishpatil55/output/snake.svg">
 </picture>
 
 ## Bonus level
@@ -122,16 +147,9 @@ Want one in your own README? [Pick a theme](https://spindle-widgets.vercel.app).
   <img align="right" width="170" alt="A sun with sunglasses in light mode, a sleeping moon in dark mode" src="./img/pixel/orb-light.svg">
 </picture>
 
-**This page has a day and a night.** Switch your [GitHub theme](https://github.com/settings/appearance) between light and dark, and look again. The sun and the moon don't behave the same.
-
-And this snake eats my commits:
+**This page has a day and a night.** Switch your [GitHub theme](https://github.com/settings/appearance) between light and dark, and look again. The garden, the concert and the players all change. The sun and the moon don't behave the same.
 
 <br clear="both">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishpatil55/manishpatil55/output/snake-dark.svg">
-  <img width="100%" alt="A snake eats the squares of my contribution graph" src="https://raw.githubusercontent.com/manishpatil55/manishpatil55/output/snake.svg">
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/camp-dark.svg">
