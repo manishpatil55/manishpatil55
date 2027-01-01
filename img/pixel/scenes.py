@@ -56,7 +56,7 @@ def door(i, night):
             d = Art(26, 26).disc(12, 12, 11, '#f2a428').disc(12, 11, 10, '#ffd23f')
             for x, c in zip((7, 15), e): d.box(x, 9, 3, 1, INKS) if c == '-' else d.box(x, 7, 3, 4, INKS) if c == 'O' else [d.dot(x + k, 8 + (k != 1), INKS) for k in range(3)] if c == '^' else d.box(x, 8, 2, 3, INKS)
             [d.dot(9 + x, 14 + y, INKS if ch == '#' else '#d8403f') for y, row in enumerate(m) for x, ch in enumerate(row) if ch != '.']; faces.append(d)
-        f.put(strip(*faces), inside(lambda t: (x0 + 1, y0 + 6)), 5.5, late=0)
+        f.put(strip(*faces), (x0 + 1, y0 + 6), frame=lambda t: t % 5.5 / 1.1)
         br = Art(28, 28)
         for x, y in ((0, 0), (22, 0), (0, 27), (22, 27)): br.box(x, y, 6, 1, '#5dff9a')
         for x, y in ((0, 0), (27, 0), (0, 22), (27, 22)): br.box(x, y, 1, 6, '#5dff9a')
