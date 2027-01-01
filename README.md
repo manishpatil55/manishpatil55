@@ -1,7 +1,7 @@
-<!-- Pixel art: img/pixel/draw.py draws it. Day in light mode, night in dark mode. -->
+<!-- Pixel art: img/pixel/game.py draws the game, img/pixel/scenes.py the rest. Day in light mode, night in dark mode. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/trail-dark.svg">
-  <img width="100%" alt="Manish Patil. A pixel traveller and a dog walk through the mountains, jump over logs and collect coins, while a rocket takes off." src="./img/pixel/trail-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/game-dark.svg">
+  <img width="100%" alt="Manish Patil. A pixel game that plays itself: a run through the forest, a mine cart, a night drive, and a space fight against a giant bug." src="./img/pixel/game-light.svg">
 </picture>
 
   
@@ -23,14 +23,14 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
-  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/run1-dark.svg">
+  <img width="100%" alt="A dog chases a bug" src="./img/pixel/run1-light.svg">
 </picture>
 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/desk-dark.svg">
-  <img align="left" width="360" alt="The pixel traveller codes at a desk with headphones on, next to a cat. A rocket takes off outside the window." src="./img/pixel/desk-light.svg">
+  <img align="left" width="360" alt="The pixel me codes at a desk. Next to it, a cat slowly pushes the coffee mug off the table." src="./img/pixel/desk-light.svg">
 </picture>
 
 - 💻 **Languages & Tools:** Python, Go, Git, VS Code, AntiGravity,..
@@ -45,9 +45,15 @@
 > always eager to learn and grow. Feel free to check out my projects and reach out!
 
 
+### 🚪 Pick a door
+
+Five of them lead to things I made. The sixth one has a sign.
+
+<p align="center"><a href="https://spindle-widgets.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/door1-dark.svg"><img width="33.3%" align="top" alt="Spindle: a live widget for the music you play" src="./img/pixel/door1-light.svg"></picture></a><a href="https://manishpatil55.github.io/fer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/door2-dark.svg"><img width="33.3%" align="top" alt="FER: it reads your facial expression in the browser" src="./img/pixel/door2-light.svg"></picture></a><a href="https://manishpatil55.github.io/rl/"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/door3-dark.svg"><img width="33.3%" align="top" alt="Beat the lap: a driver teaches itself to race" src="./img/pixel/door3-light.svg"></picture></a><a href="https://manishpatil55.github.io/rk8/"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/door4-dark.svg"><img width="33.3%" align="top" alt="RK8: my arcade of small games" src="./img/pixel/door4-light.svg"></picture></a><a href="https://manishpatil55.github.io/games/chaak/"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/door5-dark.svg"><img width="33.3%" align="top" alt="Chaak: make Indian pottery on a turning wheel" src="./img/pixel/door5-light.svg"></picture></a><a href="https://github.com/manishpatil55/manishpatil55/blob/main/secret/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/pixel/door6-dark.svg"><img width="33.3%" align="top" alt="A locked door. The sign says: do not open" src="./img/pixel/door6-light.svg"></picture></a></p>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
-  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/run2-dark.svg">
+  <img width="100%" alt="A much bigger bug chases the dog" src="./img/pixel/run2-light.svg">
 </picture>
 
 <picture align="right"> 
@@ -68,13 +74,13 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
-  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/run3-dark.svg">
+  <img width="100%" alt="The dog runs off with the coffee" src="./img/pixel/run3-light.svg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/orb-dark.svg">
-  <img align="right" width="200" alt="A pixel sun in light mode, a pixel moon in dark mode" src="./img/pixel/orb-light.svg">
+  <img align="right" width="200" alt="A sun with sunglasses in light mode, a sleeping moon in dark mode" src="./img/pixel/orb-light.svg">
 </picture>
 
 **🔍 Curious?** See how changing your GitHub theme affects the pixel world on this page! Switch between dark mode and light mode, and day turns into night.  
@@ -88,8 +94,8 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
-  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/run4-dark.svg">
+  <img width="100%" alt="A lot of bugs chase everyone" src="./img/pixel/run4-light.svg">
 </picture>
 
 <!--
@@ -110,7 +116,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/camp-dark.svg">
-  <img width="100%" alt="The pixel traveller rests at a campfire next to a tent, and the dog sleeps." src="./img/pixel/camp-light.svg">
+  <img width="100%" alt="The pixel me tells a scary story at the campfire: it was Friday night, and he pushed to main without any tests." src="./img/pixel/camp-light.svg">
 </picture>
 
 
