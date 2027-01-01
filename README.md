@@ -1,5 +1,8 @@
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=13,4,20&height=200&section=header&text=Manish%20Patil&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff" width="100%" />
+<!-- Pixel art: img/pixel/draw.py draws it. Day in light mode, night in dark mode. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/trail-dark.svg">
+  <img width="100%" alt="Manish Patil. A pixel traveller and a dog walk through the mountains, jump over logs and collect coins, while a rocket takes off." src="./img/pixel/trail-light.svg">
+</picture>
 
   
 
@@ -19,10 +22,16 @@
 [website]: https://manishpatil55.github.io
 
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
+  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+</picture>
 
 
-<img align="left" alt="Coding" width="360" height="255" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/desk-dark.svg">
+  <img align="left" width="360" alt="The pixel traveller codes at a desk with headphones on, next to a cat. A rocket takes off outside the window." src="./img/pixel/desk-light.svg">
+</picture>
 
 - 💻 **Languages & Tools:** Python, Go, Git, VS Code, AntiGravity,..
 - 🔧 **Currently Learning:** AI/ML, Cloud Computing,..
@@ -36,7 +45,10 @@
 > always eager to learn and grow. Feel free to check out my projects and reach out!
 
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
+  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+</picture>
 
 <picture align="right"> 
   <img width="370" align="right" alt="current music activity" src="https://spotify-widgets.vercel.app/api/spotify" width="100%">
@@ -55,15 +67,17 @@
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<picture align="right"> 
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/25423296/163456776-7f95b81a-f1ed-45f7-b7ab-8fa810d529fa.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">
-  <img width="200" align="right" alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
+  <img width="100%" alt="" src="./img/pixel/path-light.svg">
 </picture>
 
-**🔍 Curious?** See how changing your GitHub theme affects the image below! Switch between dark mode and light mode to see how the look transforms.  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/orb-dark.svg">
+  <img align="right" width="200" alt="A pixel sun in light mode, a pixel moon in dark mode" src="./img/pixel/orb-light.svg">
+</picture>
+
+**🔍 Curious?** See how changing your GitHub theme affects the pixel world on this page! Switch between dark mode and light mode, and day turns into night.  
  
 **To switch themes:**  
 - Go to [**Settings**](https://github.com/settings/profile)  
@@ -73,7 +87,10 @@
 > Give it a try and see the results for yourself! 👀  
 
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/path-dark.svg">
+  <img width="100%" alt="" src="./img/pixel/path-light.svg">
+</picture>
 
 <!--
 [![Spotify](https://spotify-widgets.vercel.app/api/spotify)](https://open.spotify.com/user/dai8yewnucqjjqcjueoy94q16)
@@ -91,7 +108,10 @@
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=13,4,20&height=120&section=footer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./img/pixel/camp-dark.svg">
+  <img width="100%" alt="The pixel traveller rests at a campfire next to a tent, and the dog sleeps." src="./img/pixel/camp-light.svg">
+</picture>
 
 
 
